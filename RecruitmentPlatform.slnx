@@ -1,8 +1,0 @@
-<Solution>
-  <Folder Name="/src/">
-    <Project Path="src/Recruitment.API/Recruitment.API.csproj" />
-    <Project Path="src/Recruitment.Application/Recruitment.Application.csproj" />
-    <Project Path="src/Recruitment.Domain/Recruitment.Domain.csproj" />
-    <Project Path="src/Recruitment.Infrastructure/Recruitment.Infrastructure.csproj" />
-  </Folder>
-</Solution>
