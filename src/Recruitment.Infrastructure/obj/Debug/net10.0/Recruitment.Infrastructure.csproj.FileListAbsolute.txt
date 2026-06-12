@@ -16,3 +16,5 @@
 /home/wael/Projects/AI-Powered-Recruitment-Platform/src/Recruitment.Infrastructure/obj/Debug/net10.0/refint/Recruitment.Infrastructure.dll
 /home/wael/Projects/AI-Powered-Recruitment-Platform/src/Recruitment.Infrastructure/obj/Debug/net10.0/Recruitment.Infrastructure.pdb
 /home/wael/Projects/AI-Powered-Recruitment-Platform/src/Recruitment.Infrastructure/obj/Debug/net10.0/ref/Recruitment.Infrastructure.dll
+/home/wael/Projects/AI-Powered-Recruitment-Platform/src/Recruitment.Infrastructure/bin/Debug/net10.0/Recruitment.Infrastructure.runtimeconfig.json
+/home/wael/Projects/AI-Powered-Recruitment-Platform/src/Recruitment.Infrastructure/obj/Debug/net10.0/Recruitment.Infrastructure.genruntimeconfig.cache

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Recruitment.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a12bf38f877b9eec0f202dfb145ba8205d2877cd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c90dad401364ec25d3fe0feeddc19b69b8d8fbc5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Recruitment.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Recruitment.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
